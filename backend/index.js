@@ -48,7 +48,7 @@ app.listen(PORT, async () => {
   try {
     await connectDB();
     console.log("✅ MongoDB connected successfully");
-    console.log("🚀 Server running at port ${PORT}");
+    console.log(`🚀 Server running at port ${PORT}`);
   } catch (error) {
     console.error("❌ Database connection failed:", error.message);
   }
